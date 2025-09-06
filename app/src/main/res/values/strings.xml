@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">MisInfo</string>
+    <string name="text_to_analyze">The Text to be analyzed is:</string>
+    <string name="enter_text">Enter your text to analyze it</string>
+    <string name="input_type_dropdown">Choose type of your input</string>
+    <string name="upload_image">Upload image</string>
+    <string name="pick_image_from_gallery">Pick Image From Gallery</string>
+    <string name="take_Screenshot">Take a Screenshot</string>
+    <string name="save_screenshot">Save Screenshot</string>
+    <string name="extracted_text">The extracted text is:</string>
+    <string name="find_indicators">Find Indicators</string>
+    <string name="submit">Submit</string>
+    <string name="enter_text_placeholder">Enter Text</string>
+    <string name="detected_indicators_result">The detected indicators are:</string>
+    <string name="list_indicators">List of indicators:</string>
+    <string name="indicator_text">Text: </string>
+    <string name="indicator_explanation">Explanation: </string>
+    <string name="input_type">Input Type</string>
+    <string name="delete_image">Delete image</string>
+    <string name="expand_image">Expand image</string>
+    <string name="not_implemented_type">This Type is not implemented yet!</string>
+    <string name="welcome_2_misInfo">Welcome to MisInfo App!</string>
+</resources>
